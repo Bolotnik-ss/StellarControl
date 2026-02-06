@@ -1,0 +1,58 @@
+# Объекты C++ и библиотеки
+*.slo
+*.lo
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.exp
+*.ilk
+*.pdb
+*.idb
+
+# Настройки Qt Creator и IDE
+.qtcreator/
+*.user
+*.user.*
+*.mode.*
+*.sts
+*.[jJ][oO][bB]
+*.bak
+*.swp
+*.[pP][rR][oO].user*
+.vscode/
+.idea/
+
+# Генерируемые файлы Qt
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+Makefile*
+*-build-*
+
+# Файлы сборки CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+StellarControl_autogen/
+
+# Директории сборки
+build/
+build-*/
+out/
+
+# Исполняемые файлы
+debug/
+release/
+*.exe
+*.app
+StellarControl
